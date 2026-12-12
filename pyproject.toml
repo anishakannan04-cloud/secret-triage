@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secret-triage"
+version = "0.1.0"
+description = "Scan git history for leaked secrets, check if live, and rank by risk"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[project.scripts]
+secret-triage = "secret_triage.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
